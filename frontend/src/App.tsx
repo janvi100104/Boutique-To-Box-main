@@ -9,6 +9,7 @@ import Design from "./pages/Design";
 import About from "./pages/About";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
+import ContactUs from "./pages/Contact";
 import ResetPassword from "./pages/ResetPassword";
 import NotFound from "./pages/NotFound";
 import { GoogleCallback } from "./pages/GoogleCallback";
@@ -38,6 +39,7 @@ const App = () => (
             <Route path="/design" element={<Design />} />
             <Route path="/about" element={<About />} />
             <Route path="/login" element={<Login />} />
+            <Route path="/contact" element={<ContactUs />} />
             <Route path="/signup" element={<Signup />} />
             <Route path="/reset-password" element={<ResetPassword />} />
             <Route path="/auth/google/callback" element={<GoogleCallback />} />
